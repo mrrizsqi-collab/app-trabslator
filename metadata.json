@@ -1,0 +1,10 @@
+{
+  "name": "Remix LayarTranslate",
+  "description": "Penerjemah layar interaktif dan terjemahan suara langsung real-time berbasis Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
